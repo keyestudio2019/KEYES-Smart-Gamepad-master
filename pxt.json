@@ -4,7 +4,6 @@
         "core": "*"
     },
     "description": "Micro:bit Smart Gamepad is developed and maintained by Shenzhen KEYES DIY Robot Co., Ltd. micro:bit 智能手柄由深圳市科易互动机器人有限公司开发、维护",
-    "icon": "icon.png",
     "license": "MIT",
     "files": [
         "main.ts",
